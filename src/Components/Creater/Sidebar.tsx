@@ -15,7 +15,6 @@ import {
   Bell,
   User,
   Divide,
-  TrendingUp,
 } from 'lucide-react';
 import React, { useState, useEffect, useCallback } from 'react';
 import { cookieAuthUtils } from '@/lib/cookieAuth';
@@ -30,7 +29,6 @@ const sidebarItems = [
   { name: 'Marketplace', icon: Store, href: '/creator/marketplace' },
   { name: 'Bids', icon: FileText, href: '/creator/bids' },
   { name: 'Competitors', icon: Users, href: '/creator/competitors' },
-  { name: 'Finance', icon: TrendingUp, href: '/creator/finance' },
   { name: 'Notifications', icon: Bell, href: '/creator/notifications' },
   { name: 'Settings', icon: Settings, href: '/creator/settings' },
 ];
